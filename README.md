@@ -10,7 +10,7 @@ I build test suites that explain their own failures: expected values computed fr
 
 | Project | Stack | Tests | Highlights |
 | :--- | :--- | ---: | :--- |
-| **[Web CRM platform](https://github.com/Kal9941/qa-automation-case-studies#1--web-crm-platform--e2e-api-contracts--load)** 🔒 | Cypress 15 · k6 · Zod | 1,190 | Web CRM platform: web E2E + direct API contracts; every spec runs offline on mocks or against the live backend; weekly mock drift check |
+| **[Web CRM platform](https://github.com/Kal9941/qa-automation-case-studies#1--web-crm-platform--e2e-api-contracts--load)** 🔒 | Cypress 15 · k6 · Zod | 1,190 | Web E2E + direct API contracts; every spec runs offline on mocks or against the live backend; weekly mock drift check |
 | **[Native Android app](https://github.com/Kal9941/qa-automation-case-studies#2--native-android-app--jetpack-compose)** 🔒 | Appium 3.8 · UiAutomator2 · WebdriverIO · Cucumber | 198 | Android Jetpack Compose app against its real backend; no XPath; zeroed app state before each scenario |
 | **[playwright-e2e-portfolio](https://github.com/Kal9941/playwright-e2e-portfolio)** | Playwright 1.65 · TypeScript · Zod | 134 | 290 executions on 3 engines + 2 phones; failure trace; WebKit races measured and handled (~7% → 151/151) |
 | **[selenium-java-cucumber-suite](https://github.com/Kal9941/selenium-java-cucumber-suite)** | Selenium 4.54 · Java 21 · Cucumber · REST Assured | 87 | 171 executions on Chrome, Firefox and Edge; WebDriver BiDi capture; JSON Schema contracts |
