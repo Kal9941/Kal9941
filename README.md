@@ -59,7 +59,7 @@ Public and private together: 2,599 automated tests.
 
 ## 🛠️ Toolbox
 
-Cypress · Playwright · Selenium · Appium · WebdriverIO · Cucumber / Gherkin · k6 · REST Assured · Zod · JSON Schema · Allure · pgTAP · TypeScript · JavaScript · Java · Kotlin · Jetpack Compose · Supabase · PostgreSQL · GitHub Actions
+Cypress · Playwright · Selenium · Appium · WebdriverIO · Cucumber / Gherkin · k6 · REST Assured · Zod · JSON Schema · Allure · pgTAP · TypeScript · JavaScript · Java · Kotlin · Jetpack Compose · Supabase · PostgreSQL · GitHub Actions · Jira · Scrum
 
 ---
 
