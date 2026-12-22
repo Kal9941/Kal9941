@@ -45,7 +45,7 @@ The SauceDemo + JSONPlaceholder scope is implemented three times — **Cypress**
 
 | Project | Stack | Tests | CI | Highlights |
 | :--- | :--- | ---: | :---: | :--- |
-| **[agents-context-framework](https://github.com/Kal9941/agents-context-framework)** | Markdown · Node.js | — | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/agents-context-framework/ci.yml?branch=main&label=CI)](https://github.com/Kal9941/agents-context-framework/actions/workflows/ci.yml) | Persistent memory and governance for AI coding agents; startup context 44% to 90% smaller, measured on these projects |
+| **[agents-context-framework](https://github.com/Kal9941/agents-context-framework)** | Markdown · Node.js | — | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/agents-context-framework/ci.yml?branch=main&label=CI)](https://github.com/Kal9941/agents-context-framework/actions/workflows/ci.yml) | Persistent memory and governance for AI coding agents; startup context 55% to 91% smaller, measured on these projects |
 
 ---
 
