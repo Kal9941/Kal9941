@@ -2,7 +2,7 @@
 
 **2+ years in QA, 1+ year in test automation** · web, REST API, Android and Windows desktop · Remote from Brazil (UTC-3) · English: B2 · Open to remote and hybrid roles
 
-I make releases safer by building automated test suites that catch real bugs and explain why a test failed, so teams spend minutes on diagnosis instead of hours. I have built them in production for a B2B CRM, a native Android app and a legacy Windows ERP. I also build products test-first, like the Android game below. I started testing in a systems-implementation role, helped set up the company's dedicated QA practice, and moved into automation from there.
+I make releases safer by building automated test suites that catch real bugs and explain why a test failed, so teams spend minutes on diagnosis instead of hours. I have built them in production for a B2B CRM, a native Android app and a legacy Windows ERP. I also build products test-first, like the Android game below. I started testing as a systems analyst, kept doing it as an implementation analyst, helped set up the company's dedicated QA practice, and moved into automation from there.
 
 **Selected results**
 
