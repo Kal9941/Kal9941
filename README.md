@@ -1,8 +1,8 @@
 # Hi, I'm Klismam 👋 — QA Automation Engineer
 
-**3 years in QA, 1 year in test automation** · web, REST API, Android and Windows desktop · Remote from Brazil (UTC-3) · English: B2 · Open to remote and hybrid roles
+**2+ years in QA, 1+ year in test automation** · web, REST API, Android and Windows desktop · Remote from Brazil (UTC-3) · English: B2 · Open to remote and hybrid roles
 
-I make releases safer by building automated test suites that catch real bugs and explain why a test failed, so teams spend minutes on diagnosis instead of hours. I have built them in production for a B2B CRM, a native Android app and a legacy Windows ERP. I also build products test-first, like the Android game below.
+I make releases safer by building automated test suites that catch real bugs and explain why a test failed, so teams spend minutes on diagnosis instead of hours. I have built them in production for a B2B CRM, a native Android app and a legacy Windows ERP. I also build products test-first, like the Android game below. I started testing in a systems-implementation role, helped set up the company's dedicated QA practice, and moved into automation from there.
 
 **Selected results**
 
@@ -12,6 +12,8 @@ I make releases safer by building automated test suites that catch real bugs and
 * **Faster triage:** every red test is labeled with its root-cause category and the next step to take.
 
 > **1,679 public tests, green in CI** — UI end-to-end (web + Android), API contracts, unit and database tests, plus a [live Allure report](https://kal9941.github.io/appium-save-the-stickman/). I use AI coding agents under written, linted rules; the test design and the decisions are mine.
+>
+> **By layer:** 602 unit · 441 database (420 of them pgTAP) · 248 API · 296 UI end to end. The 92 tests of cypress-bdd-suite are left out: its README does not split all of them by layer.
 
 ---
 
@@ -65,7 +67,7 @@ Public and private together: 3,091 automated tests, not counting the 122 tests o
 
 ## 🛠️ Toolbox
 
-Cypress · Playwright · Selenium · Appium · WebdriverIO · Cucumber / Gherkin · k6 · REST Assured · Zod · JSON Schema · Allure · pgTAP · TypeScript · JavaScript · Java · Kotlin · Jetpack Compose · Supabase · PostgreSQL · GitHub Actions · Jira · Scrum
+Cypress · Playwright · Selenium · Appium · WebdriverIO · Cucumber / Gherkin · pytest · k6 · REST Assured · Postman / Newman · Pact · Hypothesis · Schemathesis · axe-core · Zod · JSON Schema · Allure · pgTAP · Testcontainers · TypeScript · JavaScript · Java · Python · Kotlin · Jetpack Compose · FastAPI · Supabase · PostgreSQL · Docker · GitHub Actions · Jira · Scrum
 
 ---
 
