@@ -11,7 +11,7 @@ I make releases safer by building automated test suites that catch real bugs and
 * **Flaky tests fixed at the cause, not retried:** two WebKit timing races measured and handled, failure rate ~7% → 0 in 151 runs, with no retries or sleeps.
 * **Faster triage:** every red test is labeled with its root-cause category and the next step to take.
 
-> **1,660 public tests, green in CI** — UI end-to-end (web + Android), API contracts, unit and database tests, plus a [live Allure report](https://kal9941.github.io/appium-save-the-stickman/). I use AI coding agents under written, linted rules; the test design and the decisions are mine.
+> **1,675 public tests, green in CI** — UI end-to-end (web + Android), API contracts, unit and database tests, plus a [live Allure report](https://kal9941.github.io/appium-save-the-stickman/). I use AI coding agents under written, linted rules; the test design and the decisions are mine.
 
 ---
 
@@ -32,7 +32,7 @@ The SauceDemo + JSONPlaceholder scope is implemented three times — **Cypress**
 | Project | Stack | Tests | CI | Highlights |
 | :--- | :--- | ---: | :---: | :--- |
 | **[playwright-e2e-suite](https://github.com/Kal9941/playwright-e2e-suite)** | Playwright 1.66 · TypeScript · Zod | 173 | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/playwright-e2e-suite/playwright.yml?branch=main&label=CI)](https://github.com/Kal9941/playwright-e2e-suite/actions/workflows/playwright.yml) | 351 executions on 3 engines + 2 phones; failure trace; WebKit races measured and handled (~7% → 151/151) |
-| **[selenium-java-cucumber-suite](https://github.com/Kal9941/selenium-java-cucumber-suite)** | Selenium 4.54 · Java 21 · Cucumber · REST Assured | 140 | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/selenium-java-cucumber-suite/selenium.yml?branch=main&label=CI)](https://github.com/Kal9941/selenium-java-cucumber-suite/actions/workflows/selenium.yml) | 275 executions on Chrome, Firefox and Edge; WebDriver BiDi capture; JSON Schema contracts |
+| **[selenium-java-cucumber-suite](https://github.com/Kal9941/selenium-java-cucumber-suite)** | Selenium 4.54 · Java 21 · Cucumber · REST Assured | 155 | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/selenium-java-cucumber-suite/selenium.yml?branch=main&label=CI)](https://github.com/Kal9941/selenium-java-cucumber-suite/actions/workflows/selenium.yml) | 312 executions on Chrome, Firefox and Edge; WebDriver BiDi capture; JSON Schema contracts |
 | **[cypress-bdd-suite](https://github.com/Kal9941/cypress-bdd-suite)** | Cypress 15 · Cucumber · Allure · k6 | 92 | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/cypress-bdd-suite/cypress.yml?branch=main&label=CI)](https://github.com/Kal9941/cypress-bdd-suite/actions/workflows/cypress.yml) | 209 executions on Chrome, Firefox and Edge; network stubbing, accessibility and pixel-exact visual checks; k6 SLA gate (p95 < 500 ms on reads); [live Allure report](https://kal9941.github.io/cypress-bdd-suite/) |
 
 ## 🐍 API built test-first
@@ -59,7 +59,7 @@ Built for an employer: the code is private and the numbers cannot be checked her
 | **[Native Android app](https://github.com/Kal9941/qa-automation-case-studies#2--native-android-app--jetpack-compose)** | Appium 3.8 · UiAutomator2 · WebdriverIO · Cucumber | 198 | Android Jetpack Compose app against its real backend; no XPath; zeroed app state before each scenario |
 | **[Legacy Windows ERP](https://github.com/Kal9941/qa-automation-case-studies#3--legacy-windows-erp--win32--delphi-vcl)** | Appium Windows Driver · WebdriverIO · Cucumber | 24 | Delphi VCL ERP; spec time 4m18s → 1m55s; prices checked against a calculation model that reads the database |
 
-Public and private together: 3,072 automated tests.
+Public and private together: 3,087 automated tests.
 
 ---
 
