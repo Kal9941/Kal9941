@@ -45,7 +45,7 @@ The SauceDemo + JSONPlaceholder scope is implemented three times — **Cypress**
 
 | Project | Stack | Tests | CI | Highlights |
 | :--- | :--- | ---: | :---: | :--- |
-| **[agents-context-framework](https://github.com/Kal9941/agents-context-framework)** | Markdown · Node.js | — | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/agents-context-framework/ci.yml?branch=main&label=CI)](https://github.com/Kal9941/agents-context-framework/actions/workflows/ci.yml) | Persistent memory and governance for AI coding agents; startup context 53% to 87% smaller, measured on these projects |
+| **[agents-context-framework](https://github.com/Kal9941/agents-context-framework)** | Markdown · Node.js | 122 | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/agents-context-framework/ci.yml?branch=main&label=CI)](https://github.com/Kal9941/agents-context-framework/actions/workflows/ci.yml) | Project memory for AI coding agents, checked by a linter; the part read at startup is 53% to 87% smaller than the full memory, measured on 10 projects |
 
 ---
 
@@ -59,7 +59,7 @@ Built for an employer: the code is private and the numbers cannot be checked her
 | **[Native Android app](https://github.com/Kal9941/qa-automation-case-studies#2--native-android-app--jetpack-compose)** | Appium 3.8 · UiAutomator2 · WebdriverIO · Cucumber | 198 | Android Jetpack Compose app against its real backend; no XPath; zeroed app state before each scenario |
 | **[Legacy Windows ERP](https://github.com/Kal9941/qa-automation-case-studies#3--legacy-windows-erp--win32--delphi-vcl)** | Appium Windows Driver · WebdriverIO · Cucumber | 24 | Delphi VCL ERP; spec time 4m18s → 1m55s; prices checked against a calculation model that reads the database |
 
-Public and private together: 3,091 automated tests.
+Public and private together: 3,091 automated tests, not counting the 122 of the agents-context-framework itself.
 
 ---
 
