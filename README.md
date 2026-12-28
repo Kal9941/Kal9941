@@ -14,7 +14,7 @@ I make releases safer by building automated test suites that catch real bugs and
 * **No deadlocks between parallel transfers:** 50 crossed transfers → 0 deadlocks, in the same suite.
 * **AI support assistant evaluated:** the cases cover groundedness, honest refusals and prompt injection (direct and indirect), and the evaluation itself is tested before the model.
 
-> **2,484+ public tests** — UI end-to-end (web + Android), API contracts, unit and database tests, plus a [live Allure report](https://kal9941.github.io/appium-save-the-stickman/). I use AI coding agents under written, linted rules; the test design and the decisions are mine.
+> **2,547+ public tests** — UI end-to-end (web + Android), API contracts, unit and database tests, plus a [live Allure report](https://kal9941.github.io/appium-save-the-stickman/). I use AI coding agents under written, linted rules; the test design and the decisions are mine.
 
 ---
 
@@ -34,7 +34,7 @@ A support assistant that answers from a FAQ, and the suite that checks whether i
 
 | Project | Stack | Tests | CI | Highlights |
 | :--- | :--- | ---: | :---: | :--- |
-| **[llm-assistant-eval-suite](https://github.com/Kal9941/llm-assistant-eval-suite)** | promptfoo · Claude (official Anthropic SDK) · FastAPI · pytest | 289+ | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/llm-assistant-eval-suite/ci.yml?branch=main&label=CI)](https://github.com/Kal9941/llm-assistant-eval-suite/actions/workflows/ci.yml) | 40 evaluation cases in 6 risk categories, not counted as tests; two prompts compared; exact checks plus an LLM judge; evaluation proven with scripted assistants |
+| **[llm-assistant-eval-suite](https://github.com/Kal9941/llm-assistant-eval-suite)** | promptfoo · Claude (official Anthropic SDK) · FastAPI · pytest | 295+ | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/llm-assistant-eval-suite/ci.yml?branch=main&label=CI)](https://github.com/Kal9941/llm-assistant-eval-suite/actions/workflows/ci.yml) | 40 evaluation cases in 6 risk categories, not counted as tests; two prompts compared; exact checks plus an LLM judge; evaluation proven with scripted assistants |
 
 ## 🪢 Save the Stickman — a real product, tested end to end
 
@@ -54,7 +54,7 @@ The SauceDemo + JSONPlaceholder scope is implemented three times — **Cypress**
 | :--- | :--- | ---: | :---: | :--- |
 | **[playwright-e2e-suite](https://github.com/Kal9941/playwright-e2e-suite)** | Playwright 1.66 · TypeScript · Zod | 173+ | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/playwright-e2e-suite/playwright.yml?branch=main&label=CI)](https://github.com/Kal9941/playwright-e2e-suite/actions/workflows/playwright.yml) | 351+ executions on 3 engines + 2 phones; failure trace; WebKit races measured and handled (~7% → 151/151) |
 | **[selenium-java-cucumber-suite](https://github.com/Kal9941/selenium-java-cucumber-suite)** | Selenium 4.54 · Java 21 · Cucumber · REST Assured | 155+ | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/selenium-java-cucumber-suite/selenium.yml?branch=main&label=CI)](https://github.com/Kal9941/selenium-java-cucumber-suite/actions/workflows/selenium.yml) | 312+ executions on Chrome, Firefox and Edge; WebDriver BiDi capture; JSON Schema contracts |
-| **[cypress-bdd-suite](https://github.com/Kal9941/cypress-bdd-suite)** | Cypress 15 · Cucumber · Allure · k6 | 92+ | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/cypress-bdd-suite/cypress.yml?branch=main&label=CI)](https://github.com/Kal9941/cypress-bdd-suite/actions/workflows/cypress.yml) | 209+ executions on Chrome, Firefox and Edge; network stubbing, accessibility and pixel-exact visual checks; k6 SLA gate (p95 < 500 ms on reads); [live Allure report](https://kal9941.github.io/cypress-bdd-suite/) |
+| **[cypress-bdd-suite](https://github.com/Kal9941/cypress-bdd-suite)** | Cypress 15 · Cucumber · Allure · k6 | 149+ | [![CI](https://img.shields.io/github/actions/workflow/status/Kal9941/cypress-bdd-suite/cypress.yml?branch=main&label=CI)](https://github.com/Kal9941/cypress-bdd-suite/actions/workflows/cypress.yml) | 310+ executions on Chrome, Firefox and Edge; network stubbing, accessibility and pixel-exact visual checks; k6 SLA gate (p95 < 500 ms on reads); [live Allure report](https://kal9941.github.io/cypress-bdd-suite/) |
 
 ## 🤖 Tooling
 
@@ -74,7 +74,7 @@ Built for an employer: the code is private and the numbers cannot be checked her
 | **[Native Android app](https://github.com/Kal9941/qa-automation-case-studies#2--native-android-app--jetpack-compose)** | Appium 3.8 · UiAutomator2 · WebdriverIO · Cucumber | 198 | Android Jetpack Compose app against its real backend; no XPath; zeroed app state before each scenario |
 | **[Legacy Windows ERP](https://github.com/Kal9941/qa-automation-case-studies#3--legacy-windows-erp--win32--delphi-vcl)** | Appium Windows Driver · WebdriverIO · Cucumber | 24 | Delphi VCL ERP; spec time 4m18s → 1m55s; prices checked against a calculation model that reads the database |
 
-Public and private together: 3,896+ automated tests, not counting the 124+ tests of agents-context-framework itself.
+Public and private together: 3,959+ automated tests, not counting the 124+ tests of agents-context-framework itself.
 
 ---
 
